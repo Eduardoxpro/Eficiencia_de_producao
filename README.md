@@ -7,7 +7,7 @@ Simulação realista de 30 dias de operação com 8 máquinas e 3 turnos.
 
 ## Principais resultados encontrados
 - OEE médio da linha: **~78 %**  
-- Turno da **Noite** é o mais produtivo  
+- Turno da **Manhã** é o mais produtivo  
 - Existe **variação clara** de desempenho entre máquinas  
 - Identificação automática do principal gargalo e motivo de parada
 
