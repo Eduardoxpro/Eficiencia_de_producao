@@ -60,4 +60,5 @@ plt.show()
 
 # 5. Exportar Excel com tudo
 df.to_excel("Dashboard_Eficiência_Produção.xlsx", index=False)
+
 print("Dashboard salvo → Dashboard_Eficiência_Produção.xlsx")
